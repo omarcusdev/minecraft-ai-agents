@@ -1,0 +1,9 @@
+mindcraft-ce/
+.aws-config.json
+profiles/
+bedrock-usage.json
+server-data/
+keys.json
+node_modules/
+.DS_Store
+*.log
